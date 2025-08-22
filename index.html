@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoConecta</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+      <link rel="shortcut icon" href="assets/Imagem do WhatsApp de 2025-06-12 à(s) 12.59.37_2c912e11-Photoroom.png" type="image/x-icon">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <div class="logo-img">
+                <i class="fas fa-leaf"></i>
+            </div>
+            EcoConecta
+        </div>
+        <nav class="navegacao">
+            <a href="#" onclick="mostrarPagina('home')" id="nav-home" class="active">Home</a>
+            <a href="#" onclick="mostrarPagina('como-funciona')" id="nav-como">Como funciona</a>
+            <a href="#" onclick="mostrarPagina('login')" id="nav-login">Entrar</a>
+            <a href="#" onclick="mostrarPagina('cadastro')" id="nav-cadastro">Inscreva-Se</a>
+        </nav>
+    </header>
+
+    <div class="container">
+     
+        <section id="home" class="pagina ativa">
+            <div class="banner">
+                <h1>Conectando Comunidades para um Futuro Sustentável</h1>
+                <p>Facilitamos a conexão entre catadores e organizadores de eventos para uma gestão eficiente de resíduos</p>
+                <div class="botoes-banner">
+                    <a href="#" onclick="mostrarPagina('login')" class="botao">Entrar</a>
+                    <a href="#" onclick="mostrarPagina('cadastro')" class="botao">Inscreva-se</a>
+                </div>
+            </div>
+
+            <div class="funcionalidades">
+                <div class="card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Integração Perfeita</h3>
+                    <p>Conectamos organizadores de eventos com catadores locais de forma simples e eficiente.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-recycle"></i>
+                    <h3>Práticas Sustentáveis</h3>
+                    <p>Promovemos iniciativas ecológicas que beneficiam toda a comunidade.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-users"></i>
+                    <h3>Comunidade Engajada</h3>
+                    <p>Junte-se a nós para fazer a diferença e criar um ambiente mais sustentável.</p>
+                </div>
+            </div>
+
+            <div class="depoimentos">
+                <h2>Depoimentos de Clientes</h2>
+                <div class="cards-depoimentos">
+                    <div class="depoimento">
+                        <div class="estrelas">★★★★★</div>
+                        <p>"Trabalhar com a EcoConecta fez uma verdadeira diferença."</p>
+                        <p class="nome">Maria Gonzalez</p>
+                        <p class="cargo">Organizadora de eventos</p>
+                    </div>
+                    <div class="depoimento">
+                        <div class="estrelas">★★★★★</div>
+                        <p>"Agradecemos a dedicação dos catadores!"</p>
+                        <p class="nome">João Silva</p>
+                        <p class="cargo">Gerente, Eventos Verdes</p>
+                    </div>
+                    <div class="depoimento">
+                        <div class="estrelas">★★★★★</div>
+                        <p>"A EcoConecta nos ajudou a atingir nossas metas de sustentabilidade."</p>
+                        <p class="nome">Ana Torres</p>
+                        <p class="cargo">Coordenadora, EcoFest</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+     
+        <section id="como-funciona" class="pagina">
+            <div class="banner">
+                <h1>Como Funciona a EcoConecta</h1>
+                <p>Processo simples e eficiente para conectar sua comunidade</p>
+            </div>
+
+            <div class="funcionalidades">
+                <div class="card">
+                    <i class="fas fa-clipboard-list"></i>
+                    <h3>1. Registre seu Evento</h3>
+                    <p>Cadastre seu evento facilmente em nossa plataforma com todas as informações necessárias.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>2. Conecte-se com Catadores</h3>
+                    <p>Nós colocamos você em contato com catadores de lixo locais qualificados.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-trash-alt"></i>
+                    <h3>3. Coleta Eficiente</h3>
+                    <p>Desfrute de uma experiência de coleta de resíduos tranquila e sustentável.</p>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="login" class="pagina">
+            <div class="form-container">
+                <div class="form-header">
+                    <div class="logo-form">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h1>Bem-vindo de volta!</h1>
+                    <p>Entre na sua conta para continuar fazendo a diferença</p>
+                </div>
+
+                <form id="form-login">
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email-login" required placeholder="E-mail">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="senha-login" required placeholder="Senha">
+                        </div>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="lembrar">
+                        <label for="lembrar">Lembrar de mim</label>
+                    </div>
+
+                    <button type="submit" class="botao-form">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Entrar
+                    </button>
+                </form>
+
+                <div class="form-links">
+                    <p><a href="#" onclick="alert('Funcionalidade em desenvolvimento')">Esqueci minha senha</a></p>
+                    <p>Não tem uma conta? <a href="#" onclick="mostrarPagina('cadastro')">Inscreva-se</a></p>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="cadastro" class="pagina">
+            <div class="form-container">
+                <div class="form-header">
+                    <div class="logo-form">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h1>Junte-se à EcoConecta</h1>
+                    <p>Faça parte da mudança sustentável em sua comunidade</p>
+                </div>
+
+                <form id="form-cadastro">
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="nome" required placeholder="Nome completo">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email" required placeholder="E-mail">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-phone"></i>
+                            <input type="tel" id="telefone" required placeholder="Telefone">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" id="cidade" required placeholder="Cidade">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-users"></i>
+                            <select id="perfil" required>
+                                <option value="">Selecione seu perfil</option>
+                                <option value="catador">Catador de Materiais Recicláveis</option>
+                                <option value="organizador">Organizador de Eventos</option>
+                                <option value="empresa">Empresa Sustentável</option>
+                                <option value="voluntario">Voluntário Ambiental</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="senha" required placeholder="Senha">
+                        </div>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="termos" required>
+                        <label for="termos">Concordo com os Termos de Uso e Política de Privacidade</label>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="newsletter">
+                        <label for="newsletter">Desejo receber novidades sobre sustentabilidade</label>
+                    </div>
+
+                    <button type="submit" class="botao-form">
+                        <i class="fas fa-leaf"></i>
+                        Criar Conta
+                    </button>
+                </form>
+
+                <div class="form-links">
+                    <p>Já tem uma conta? <a href="#" onclick="mostrarPagina('login')">Faça login</a></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="rodape">
+        <div class="logo">
+            <div class="logo-img">
+                <i class="fas fa-leaf"></i>
+            </div>
+            EcoConecta
+        </div>
+        <p>&copy; 2025 EcoConecta. Todos os direitos reservados.</p>
+        <div class="redes-sociais">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
